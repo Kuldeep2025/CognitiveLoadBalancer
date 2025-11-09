@@ -1,0 +1,118 @@
+# Compiled Object files
+*.o
+*.obj
+*.elf
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+CognitiveLoadBalancer
+*.x86_64
+*.hex
+
+# Build directories
+build/
+bin/
+obj/
+debug/
+release/
+
+# IDE specific files
+.vscode/
+.vs/
+*.code-workspace
+
+# Visual Studio
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.suo
+*.user
+*.sdf
+*.opensdf
+*.db
+*.opendb
+ipch/
+
+# CLion
+.idea/
+cmake-build-*/
+
+# Code::Blocks
+*.layout
+*.depend
+*.cbp
+
+# Dev-C++
+*.dev
+*.layout
+*.win
+
+# XCode
+*.xcodeproj/
+*.xcworkspace/
+
+# Dependency directories
+vendor/
+external/
+
+# OS specific files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile.cmake
+
+# Package managers
+.conan/
+vcpkg_installed/
+
+# Profiler output
+*.prof
+gmon.out
+
+# Memory checker output
+*.memcheck
+
+# Test coverage
+*.gcov
+*.gcda
+*.gcno
+
+# Documentation builds
+docs/html/
+docs/latex/
+docs/*.pdf
+!docs/ProjectReport.pdf
